@@ -1,0 +1,58 @@
+{
+    "summary": {
+        "form_id": 1,
+        "class": "pii",
+        "severity": "moderate",
+        "identifier_score": 0.9,
+        "health_score": 0.4,
+        "instrument_score": 0,
+        "categories": [
+            "dates"
+        ],
+        "egress": [],
+        "hash": "110f16da1a62a45eb663527b31d25e50401da0267227a5ba169f80b40a76eb89",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "dates",
+            "confidence": 0.5,
+            "evidence_type": "field_type",
+            "evidence_ref": "date",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "dates",
+            "confidence": 0.9,
+            "evidence_type": "label_term",
+            "evidence_ref": "date of birth",
+            "field_id": 2
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

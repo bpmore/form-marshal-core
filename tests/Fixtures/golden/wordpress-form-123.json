@@ -1,0 +1,40 @@
+{
+    "summary": {
+        "form_id": 123,
+        "class": "phi",
+        "severity": "high",
+        "identifier_score": 0,
+        "health_score": 0.8,
+        "instrument_score": 0,
+        "categories": [],
+        "egress": [],
+        "hash": "b476fff00c7ec86ccbca1a3d16eb99b4f1203581d63ee5d5e945b1f00015acfc",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "title_term",
+            "evidence_ref": "donor eligibility",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

@@ -1,0 +1,175 @@
+{
+    "summary": {
+        "form_id": 101,
+        "class": "phi",
+        "severity": "critical",
+        "identifier_score": 0.9,
+        "health_score": 0.9,
+        "instrument_score": 0,
+        "categories": [
+            "email",
+            "geographic",
+            "name",
+            "other_unique"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "0bf95a8d39d9f5c8c307616d4dfbe7ea48361be0bfd6c72bf72a89ba8cdf22c0",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "internal_known",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 6
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 6
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "label_term",
+            "evidence_ref": "medicine",
+            "field_id": 8
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.7,
+            "evidence_type": "form_description_term",
+            "evidence_ref": "physician",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "form_description_term",
+            "evidence_ref": "surgery",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "treatment",
+            "field_id": 9
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "medication",
+            "field_id": 11
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.9,
+            "evidence_type": "label_term",
+            "evidence_ref": "diagnoses",
+            "field_id": 10
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "email",
+            "field_id": 13
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "email",
+            "field_id": 13
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.75,
+            "evidence_type": "label_term",
+            "evidence_ref": "city",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "first name",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "last name",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "other_unique",
+            "confidence": 0.6,
+            "evidence_type": "hidden_prepopulate",
+            "evidence_ref": "allowsPrepopulate",
+            "field_id": 12
+        },
+        {
+            "kind": "identifier",
+            "tag": "other_unique",
+            "confidence": 0.6,
+            "evidence_type": "hidden_prepopulate",
+            "evidence_ref": "allowsPrepopulate",
+            "field_id": 14
+        },
+        {
+            "kind": "identifier",
+            "tag": "other_unique",
+            "confidence": 0.7,
+            "evidence_type": "label_term",
+            "evidence_ref": "reference number",
+            "field_id": 12
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

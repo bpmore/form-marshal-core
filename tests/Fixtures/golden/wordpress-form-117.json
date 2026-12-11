@@ -1,0 +1,194 @@
+{
+    "summary": {
+        "form_id": 117,
+        "class": "phi_instrument",
+        "severity": "critical",
+        "identifier_score": 0,
+        "health_score": 0.8,
+        "instrument_score": 0.95,
+        "categories": [],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "31844006507a6a95bc219e9763a311d7e9dbb889f4df437d1382f11d3087d2f9",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "nervous",
+            "field_id": 9
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "restless",
+            "field_id": 13
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "title_term",
+            "evidence_ref": "anxiety",
+            "field_id": 0
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 10
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 11
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 12
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 13
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 14
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 15
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 9
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "becoming easily annoyed or irritable",
+            "field_id": 14
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "being so restless that it is hard to sit still",
+            "field_id": 13
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "feeling afraid as if something awful might happen",
+            "field_id": 15
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "feeling nervous anxious or on edge",
+            "field_id": 9
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "not being able to stop or control worrying",
+            "field_id": 10
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "trouble relaxing",
+            "field_id": 12
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "worrying too much about different things",
+            "field_id": 11
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.9,
+            "evidence_type": "instrument_scales",
+            "evidence_ref": "7",
+            "field_id": 0
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.95,
+            "evidence_type": "instrument_items",
+            "evidence_ref": "7",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

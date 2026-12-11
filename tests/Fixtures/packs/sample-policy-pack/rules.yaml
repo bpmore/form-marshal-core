@@ -1,0 +1,15 @@
+version: 1
+lexicon:
+  identifier:
+    mrn:
+      - chart token
+detection:
+  mrn_patterns:
+    - '/\bCHT-[0-9]{7}\b/'
+severity:
+  pii: critical
+retention:
+  enabled: true
+  default_days: 30
+messages:
+  blocked_form: Please phone our office to use a secure intake form.

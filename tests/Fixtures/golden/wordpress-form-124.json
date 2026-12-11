@@ -1,0 +1,61 @@
+{
+    "summary": {
+        "form_id": 124,
+        "class": "pii",
+        "severity": "moderate",
+        "identifier_score": 0.9,
+        "health_score": 0,
+        "instrument_score": 0,
+        "categories": [
+            "file_upload",
+            "photo"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "a446133743f61aa81ae670aa667154274c441673e39592fd07b717152917bf6e",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "identifier",
+            "tag": "file_upload",
+            "confidence": 0.6,
+            "evidence_type": "field_type",
+            "evidence_ref": "fileupload",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "photo",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "post_image",
+            "field_id": 2
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

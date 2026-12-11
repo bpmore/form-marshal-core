@@ -1,0 +1,27 @@
+{
+    "name": "bpmore/form-marshal-core",
+    "description": "Classifies form fields and counts sensitive data patterns in form submissions.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "ext-ctype": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bpmore\\FormMarshalCore\\": "src/"
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0"
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true
+    }
+}

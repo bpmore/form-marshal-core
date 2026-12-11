@@ -1,0 +1,366 @@
+{
+    "summary": {
+        "form_id": 113,
+        "class": "phi",
+        "severity": "critical",
+        "identifier_score": 0.85,
+        "health_score": 0.8,
+        "instrument_score": 0,
+        "categories": [
+            "file_upload",
+            "license",
+            "name"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "fe2e88d834c53aacdb05dc7f10f8c0780aacd419feaa1751a70b9f7ef476099e",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 7
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 7
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.3,
+            "evidence_type": "description_term",
+            "evidence_ref": "procedure",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.36,
+            "evidence_type": "description_term",
+            "evidence_ref": "condition",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.36,
+            "evidence_type": "description_term",
+            "evidence_ref": "provider",
+            "field_id": 7
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.42,
+            "evidence_type": "description_term",
+            "evidence_ref": "appointment",
+            "field_id": 8
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.42,
+            "evidence_type": "description_term",
+            "evidence_ref": "clinic",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.42,
+            "evidence_type": "placeholder_term",
+            "evidence_ref": "therapy",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "description_term",
+            "evidence_ref": "patient",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "description_term",
+            "evidence_ref": "patient",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "description_term",
+            "evidence_ref": "patient",
+            "field_id": 8
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "description_term",
+            "evidence_ref": "treatment",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "placeholder_term",
+            "evidence_ref": "pregnan",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.48,
+            "evidence_type": "placeholder_term",
+            "evidence_ref": "surgery",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "procedure",
+            "field_id": 3
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "form_description_term",
+            "evidence_ref": "condition",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "form_description_term",
+            "evidence_ref": "provider",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "label_term",
+            "evidence_ref": "condition",
+            "field_id": 2
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "label_term",
+            "evidence_ref": "provider",
+            "field_id": 1
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "label_term",
+            "evidence_ref": "provider",
+            "field_id": 8
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "label_term",
+            "evidence_ref": "provider",
+            "field_id": 9
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.6,
+            "evidence_type": "title_term",
+            "evidence_ref": "provider",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "form_description_term",
+            "evidence_ref": "treatment",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "treatment",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "file_upload",
+            "confidence": 0.6,
+            "evidence_type": "field_type",
+            "evidence_ref": "fileupload",
+            "field_id": 5
+        },
+        {
+            "kind": "identifier",
+            "tag": "license",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "npi",
+            "field_id": 9
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "patient@description_term",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "patient@description_term",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "provider@description_term",
+            "field_id": 7
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "provider@label_term",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "provider@label_term",
+            "field_id": 8
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.5,
+            "evidence_type": "person_reference",
+            "evidence_ref": "provider@label_term",
+            "field_id": 9
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.6,
+            "evidence_type": "description_term",
+            "evidence_ref": "name",
+            "field_id": 8
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.6,
+            "evidence_type": "person_named",
+            "evidence_ref": "honorific",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "name",
+            "field_id": 8
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "full name",
+            "field_id": 1
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

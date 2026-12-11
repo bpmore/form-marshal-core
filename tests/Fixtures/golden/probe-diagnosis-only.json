@@ -1,0 +1,40 @@
+{
+    "summary": {
+        "form_id": 1,
+        "class": "phi",
+        "severity": "high",
+        "identifier_score": 0,
+        "health_score": 0.9,
+        "instrument_score": 0,
+        "categories": [],
+        "egress": [],
+        "hash": "5cd356e695ad8a18d148b9f6e6e08ca20c7e649ed0225a7c5a213b6d893b2293",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.9,
+            "evidence_type": "label_term",
+            "evidence_ref": "diagnosis",
+            "field_id": 1
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

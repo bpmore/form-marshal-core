@@ -1,0 +1,118 @@
+{
+    "summary": {
+        "form_id": 111,
+        "class": "phi",
+        "severity": "critical",
+        "identifier_score": 0.9,
+        "health_score": 0.8,
+        "instrument_score": 0,
+        "categories": [
+            "email",
+            "geographic",
+            "name"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "1be7d48f4f4116494519470bf45ab5ed424a484e0441a00870776d9f51161a79",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "internal_known",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "internal_known",
+            "evidence_ref": "n2",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "disease",
+            "field_id": 4
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "email",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "email",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.75,
+            "evidence_type": "label_term",
+            "evidence_ref": "city",
+            "field_id": 6
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "address",
+            "field_id": 6
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.6,
+            "evidence_type": "person_named",
+            "evidence_ref": "honorific",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "name",
+            "field_id": 5
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "name",
+            "field_id": 5
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

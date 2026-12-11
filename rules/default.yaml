@@ -1,0 +1,5 @@
+# The classifier supplies the built-in vocabulary and validated value detectors.
+version: 1
+retention:
+  enabled: false
+  default_days: null

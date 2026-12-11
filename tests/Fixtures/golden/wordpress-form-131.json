@@ -1,0 +1,60 @@
+{
+    "summary": {
+        "form_id": 131,
+        "class": "pii",
+        "severity": "moderate",
+        "identifier_score": 0.85,
+        "health_score": 0,
+        "instrument_score": 0,
+        "categories": [
+            "email"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "91dde177c8442d14071a456303d2428c9926ecd8f5500b72563ea221adc6bba5",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "internal_known",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "email",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.3,
+            "evidence_type": "ambiguous_term",
+            "evidence_ref": "address",
+            "field_id": 3
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "summary": {
+        "form_id": 1,
+        "class": "phi",
+        "severity": "high",
+        "identifier_score": 0.5,
+        "health_score": 0.7,
+        "instrument_score": 0,
+        "categories": [],
+        "egress": [],
+        "hash": "0c16a501fb37e3a4590fa5007d6100953d14f8af2f4bd16d907de70dfafdace9",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.7,
+            "evidence_type": "label_term",
+            "evidence_ref": "appointment",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "dates",
+            "confidence": 0.5,
+            "evidence_type": "field_type",
+            "evidence_ref": "date",
+            "field_id": 1
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

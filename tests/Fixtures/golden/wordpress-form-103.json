@@ -1,0 +1,239 @@
+{
+    "summary": {
+        "form_id": 103,
+        "class": "phi",
+        "severity": "critical",
+        "identifier_score": 0.9,
+        "health_score": 0.8,
+        "instrument_score": 0,
+        "categories": [
+            "email",
+            "geographic",
+            "name",
+            "phone"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "01e91bb1d676052218b43d4409be067a074f574397e4f352358d59c4dcf51a95",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "internal_known",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 19
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 20
+        },
+        {
+            "kind": "health",
+            "tag": "free_text",
+            "confidence": 0.4,
+            "evidence_type": "textarea",
+            "evidence_ref": "textarea",
+            "field_id": 7
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 19
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 20
+        },
+        {
+            "kind": "health",
+            "tag": "free_text_disclosure",
+            "confidence": 0.5,
+            "evidence_type": "free_text_invite",
+            "evidence_ref": "textarea",
+            "field_id": 7
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "due date",
+            "field_id": 5
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "unit",
+            "field_id": 15
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "unit",
+            "field_id": 16
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.7,
+            "evidence_type": "label_term",
+            "evidence_ref": "allergies",
+            "field_id": 19
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.7,
+            "evidence_type": "label_term",
+            "evidence_ref": "allergies",
+            "field_id": 20
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.8,
+            "evidence_type": "title_term",
+            "evidence_ref": "pregnan",
+            "field_id": 0
+        },
+        {
+            "kind": "identifier",
+            "tag": "dates",
+            "confidence": 0.5,
+            "evidence_type": "field_type",
+            "evidence_ref": "date",
+            "field_id": 5
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "email",
+            "field_id": 6
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "email",
+            "field_id": 6
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.75,
+            "evidence_type": "label_term",
+            "evidence_ref": "mailing address",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "geographic",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "address",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "name",
+            "field_id": 17
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "name",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "name",
+            "field_id": 20
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "name",
+            "field_id": 17
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "name",
+            "field_id": 1
+        },
+        {
+            "kind": "identifier",
+            "tag": "phone",
+            "confidence": 0.8,
+            "evidence_type": "label_term",
+            "evidence_ref": "phone",
+            "field_id": 3
+        },
+        {
+            "kind": "identifier",
+            "tag": "phone",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "phone",
+            "field_id": 3
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

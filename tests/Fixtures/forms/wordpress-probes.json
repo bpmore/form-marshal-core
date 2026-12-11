@@ -1,0 +1,31 @@
+{
+    "reason-only": {
+        "id": 1,
+        "title": "Contact",
+        "fields": [
+            {"id": 1, "type": "textarea", "label": "Reason for visit"}
+        ]
+    },
+    "reason-plus-dob": {
+        "id": 1,
+        "title": "Contact",
+        "fields": [
+            {"id": 1, "type": "textarea", "label": "Reason for visit"},
+            {"id": 2, "type": "date", "label": "Date of birth"}
+        ]
+    },
+    "appointment-date": {
+        "id": 1,
+        "title": "Contact",
+        "fields": [
+            {"id": 1, "type": "date", "label": "Preferred appointment date"}
+        ]
+    },
+    "diagnosis-only": {
+        "id": 1,
+        "title": "Contact",
+        "fields": [
+            {"id": 1, "type": "text", "label": "Diagnosis"}
+        ]
+    }
+}

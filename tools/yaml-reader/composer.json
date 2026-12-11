@@ -1,0 +1,14 @@
+{
+    "name": "bpmore/form-marshal-yaml-build",
+    "description": "Locked sources for the shared policy reader.",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "ext-ctype": "*",
+        "symfony/yaml": "^5.4"
+    },
+    "config": {
+        "platform": { "php": "7.4.33" },
+        "allow-plugins": false
+    }
+}

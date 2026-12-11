@@ -1,0 +1,242 @@
+{
+    "summary": {
+        "form_id": 120,
+        "class": "phi_instrument",
+        "severity": "critical",
+        "identifier_score": 0,
+        "health_score": 0.9,
+        "instrument_score": 0.95,
+        "categories": [],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "023a249ec87350333b4d78693d2f74d33b54675b611a47bde2c892483736a631",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.4,
+            "evidence_type": "label_term",
+            "evidence_ref": "concentrat",
+            "field_id": 18
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.4,
+            "evidence_type": "label_term",
+            "evidence_ref": "weight",
+            "field_id": 15
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "appetite",
+            "field_id": 15
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.5,
+            "evidence_type": "label_term",
+            "evidence_ref": "fidget",
+            "field_id": 19
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.7,
+            "evidence_type": "label_term",
+            "evidence_ref": "hopeless",
+            "field_id": 12
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.9,
+            "evidence_type": "label_term",
+            "evidence_ref": "better off dead",
+            "field_id": 21
+        },
+        {
+            "kind": "health",
+            "tag": "health",
+            "confidence": 0.9,
+            "evidence_type": "label_term",
+            "evidence_ref": "hurting yourself",
+            "field_id": 21
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 12
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 13
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 14
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 15
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 16
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 17
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 18
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 19
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.6,
+            "evidence_type": "instrument_scale",
+            "evidence_ref": "phq_gad",
+            "field_id": 21
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "better off dead",
+            "field_id": 21
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "feeling bad about yourself",
+            "field_id": 17
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "feeling down depressed irritable or hopeless",
+            "field_id": 12
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "feeling tired or having little energy",
+            "field_id": 16
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "little interest or pleasure in doing things",
+            "field_id": 13
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "moving or speaking so slowly",
+            "field_id": 19
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "poor appetite weight loss or overeating",
+            "field_id": 15
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.7,
+            "evidence_type": "instrument_item",
+            "evidence_ref": "trouble concentrating on things",
+            "field_id": 18
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.9,
+            "evidence_type": "instrument_scales",
+            "evidence_ref": "9",
+            "field_id": 0
+        },
+        {
+            "kind": "instrument",
+            "tag": "instrument",
+            "confidence": 0.95,
+            "evidence_type": "instrument_items",
+            "evidence_ref": "8",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

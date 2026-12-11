@@ -1,0 +1,32 @@
+--- a/Symfony/Component/Yaml/Inline.php
++++ b/Symfony/Component/Yaml/Inline.php
+@@ -693,26 +693,14 @@
+             case \in_array($scalar[0], ['+', '-', '.'], true) || is_numeric($scalar[0]):
+                 if (Parser::preg_match('{^[+-]?[0-9][0-9_]*$}', $scalar)) {
+                     $scalar = str_replace('_', '', $scalar);
++                    if ('+' === $scalar[0]) {
++                        $scalar = substr($scalar, 1);
++                    }
+                 }
+
+                 switch (true) {
+                     case ctype_digit($scalar):
+-                        if (preg_match('/^0[0-7]+$/', $scalar)) {
+-                            trigger_deprecation('symfony/yaml', '5.1', 'Support for parsing numbers prefixed with 0 as octal numbers. They will be parsed as strings as of 6.0. Use "%s" to represent the octal number.', '0o'.substr($scalar, 1));
+-
+-                            return octdec($scalar);
+-                        }
+-
+-                        $cast = (int) $scalar;
+-
+-                        return ($scalar === (string) $cast) ? $cast : $scalar;
+                     case '-' === $scalar[0] && ctype_digit(substr($scalar, 1)):
+-                        if (preg_match('/^-0[0-7]+$/', $scalar)) {
+-                            trigger_deprecation('symfony/yaml', '5.1', 'Support for parsing numbers prefixed with 0 as octal numbers. They will be parsed as strings as of 6.0. Use "%s" to represent the octal number.', '-0o'.substr($scalar, 2));
+-
+-                            return -octdec(substr($scalar, 1));
+-                        }
+-
+                         $cast = (int) $scalar;
+
+                         return ($scalar === (string) $cast) ? $cast : $scalar;

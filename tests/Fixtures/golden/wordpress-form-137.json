@@ -1,0 +1,42 @@
+{
+    "summary": {
+        "form_id": 137,
+        "class": "clear",
+        "severity": "low",
+        "identifier_score": 0,
+        "health_score": 0,
+        "instrument_score": 0,
+        "categories": [],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "53ea88d3b20cbb6cfb6761b8c1d6b8a7fe8575ffdac7ac6b98c07abb195e67ef",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "summary": {
+        "form_id": 128,
+        "class": "pii",
+        "severity": "moderate",
+        "identifier_score": 0.9,
+        "health_score": 0,
+        "instrument_score": 0,
+        "categories": [
+            "email",
+            "name"
+        ],
+        "egress": [
+            "egress_email"
+        ],
+        "hash": "60a9233be525cfc91e44193b930d00310902bb060d77a05991418c6b6735a576",
+        "sample_size": 0
+    },
+    "signals": [
+        {
+            "kind": "egress",
+            "tag": "egress_email",
+            "confidence": 1,
+            "evidence_type": "dynamic",
+            "evidence_ref": "n1",
+            "field_id": 0
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "email",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "email",
+            "confidence": 0.9,
+            "evidence_type": "field_type",
+            "evidence_ref": "email",
+            "field_id": 2
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "first name",
+            "field_id": 5
+        },
+        {
+            "kind": "identifier",
+            "tag": "name",
+            "confidence": 0.85,
+            "evidence_type": "label_term",
+            "evidence_ref": "last name",
+            "field_id": 6
+        },
+        {
+            "kind": "review",
+            "tag": "ip_capture",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "preventIP_off",
+            "field_id": 0
+        },
+        {
+            "kind": "review",
+            "tag": "retention_none",
+            "confidence": 1,
+            "evidence_type": "personal_data",
+            "evidence_ref": "retain",
+            "field_id": 0
+        }
+    ]
+}
